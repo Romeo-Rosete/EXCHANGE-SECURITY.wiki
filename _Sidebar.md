@@ -1,0 +1,1 @@
+![Stock control supervisors](https://www.cmcmarkets.ca/)
